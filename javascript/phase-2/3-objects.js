@@ -99,4 +99,24 @@ const minAge = users.reduce((min, next) => (next.age < min.age ? next : min));
 console.log(maxAge);
 console.log(minAge);
 
-// Nested Object
+// Nested Object is object inside its parent object.
+
+// It allow complex data structure from real world.
+// It enclosed by its parent.
+
+// addToCard{mouse{}, keyboard{}, monitor{}}
+
+let player = {
+  name: "Srin Naravuoch",
+  age: 21,
+  isStudent: true,
+  address: {
+    street: "99B",
+    village: "Boeng Salang",
+    city: "Phnom Penh",
+  },
+};
+
+for (let property in player.address) {
+  console.log(player.address[property]);
+}
